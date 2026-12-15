@@ -100,12 +100,13 @@ def build_wave_svg(phase: float) -> str:
 
 
 def format_repo_rows(repos: list[dict]) -> str:
-    # Prioritize own non-fork repos first, then forks, sorted by most recently pushed
+    # Only show own active (non-fork, non-disabled) repos sorted by most recently pushed
+    own = [r for r in repos if not r.get("fork") and not r.get("disabled")]
     ordered = sorted(
-        repos,
-        key=lambda r: (bool(r.get("fork")), -(dt.datetime.fromisoformat(
+        own,
+        key=lambda r: -(dt.datetime.fromisoformat(
             (r.get("pushed_at") or r.get("updated_at") or "1970-01-01T00:00:00Z").replace("Z", "+00:00")
-        ).timestamp())),
+        ).timestamp()),
     )
     selected = ordered[:3]
 
@@ -115,13 +116,11 @@ def format_repo_rows(repos: list[dict]) -> str:
         if i < len(selected):
             repo = selected[i]
             name = str(repo.get("name", ""))[:22]
-            is_fork = bool(repo.get("fork"))
-            lang = repo.get("language") or ("profile" if name.lower() == USERNAME.lower() else ("fork" if is_fork else "repo"))
+            lang = repo.get("language") or ("profile" if name.lower() == USERNAME.lower() else "repo")
             stars = int(repo.get("stargazers_count") or 0)
-            tag = f"{lang.lower()}" + (f" · ★{stars}" if stars > 0 else (" · fork" if is_fork and lang.lower() != "fork" else ""))
-            name_color = "#d8d8d8" if not is_fork else "#9a9a9a"
+            tag = f"{lang.lower()}" + (f" · ★{stars}" if stars > 0 else "")
             out.append(
-                f'    <text x="496" y="{y}"><tspan fill="#4c4c4c">▸ </tspan><tspan fill="{name_color}">{html.escape(name)}</tspan></text>'
+                f'    <text x="496" y="{y}"><tspan fill="#4c4c4c">▸ </tspan><tspan fill="#d8d8d8">{html.escape(name)}</tspan></text>'
             )
             out.append(
                 f'    <text x="824" y="{y}" text-anchor="end" fill="#5c5c5c">{html.escape(tag)}</text>'
@@ -141,9 +140,10 @@ def render_svg(user: dict, repos: list[dict], now_utc: dt.datetime) -> str:
     )
     bar_filled, bar_empty, year_pct = compute_year_progress(now_local)
 
-    public_repos = int(user.get("public_repos") or len(repos))
+    own_repos = [r for r in repos if not r.get("fork") and not r.get("disabled")]
+    public_repos = len(own_repos)
     followers = int(user.get("followers") or 0)
-    total_stars = sum(int(r.get("stargazers_count") or 0) for r in repos)
+    total_stars = sum(int(r.get("stargazers_count") or 0) for r in own_repos)
 
     # Smooth daily wave phase drift based on day-of-year + half-day slot
     day_of_year = now_local.timetuple().tm_yday
