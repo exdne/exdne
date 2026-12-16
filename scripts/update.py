@@ -8,7 +8,6 @@ import html
 import json
 import math
 import os
-import urllib.error
 import urllib.request
 from pathlib import Path
 
