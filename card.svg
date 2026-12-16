@@ -39,7 +39,7 @@
   <g class="mono" font-size="12" xml:space="preserve">
     <text x="32" y="169"><tspan fill="#5c5c5c">year    </tspan><tspan fill="#404040">[</tspan><tspan fill="#d4d4d4">███████████████████</tspan><tspan fill="#282828">░</tspan><tspan fill="#404040">]</tspan><tspan fill="#8a8a8a">  95.8%</tspan></text>
     <text x="32" y="191"><tspan fill="#5c5c5c">repos   </tspan><tspan fill="#cfcfcf">02 public</tspan><tspan fill="#444444"> · </tspan><tspan fill="#8a8a8a">2 stars</tspan></text>
-    <text x="32" y="213"><tspan fill="#5c5c5c">sync    </tspan><tspan fill="#a0a0a0">2026-12-16 14:18 +03</tspan><tspan fill="#444444"> · </tspan><tspan fill="#5c5c5c">12h cron</tspan></text>
+    <text x="32" y="213"><tspan fill="#5c5c5c">sync    </tspan><tspan fill="#a0a0a0">2026-12-16 14:21 +03</tspan><tspan fill="#444444"> · </tspan><tspan fill="#5c5c5c">12h cron</tspan></text>
   </g>
 
   <!-- Bottom vertical divider -->
@@ -47,10 +47,10 @@
 
   <!-- Bottom-right: auto-synced repo index -->
   <g class="mono" font-size="12" xml:space="preserve">
-    <text x="496" y="169"><tspan fill="#4c4c4c">▸ </tspan><tspan fill="#d8d8d8">wisp</tspan></text>
-    <text x="824" y="169" text-anchor="end" fill="#5c5c5c">c# · ★1</text>
-    <text x="496" y="191"><tspan fill="#4c4c4c">▸ </tspan><tspan fill="#d8d8d8">exdne</tspan></text>
-    <text x="824" y="191" text-anchor="end" fill="#5c5c5c">python · ★1</text>
+    <text x="496" y="169"><tspan fill="#4c4c4c">▸ </tspan><tspan fill="#d8d8d8">exdne</tspan></text>
+    <text x="824" y="169" text-anchor="end" fill="#5c5c5c">python · ★1</text>
+    <text x="496" y="191"><tspan fill="#4c4c4c">▸ </tspan><tspan fill="#d8d8d8">wisp</tspan></text>
+    <text x="824" y="191" text-anchor="end" fill="#5c5c5c">c# · ★1</text>
     <text x="496" y="213" fill="#2b2b2b">· —</text>
   </g>
 
