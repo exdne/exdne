@@ -13,7 +13,7 @@
 
     <text x="32" y="75"  font-size="12.5"><tspan fill="#5c5c5c">focus   </tspan><tspan fill="#cfcfcf">automation, scripts, small tools</tspan></text>
     <text x="32" y="97"  font-size="12.5"><tspan fill="#5c5c5c">env     </tspan><tspan fill="#a8a8a8">windows · powershell · python</tspan></text>
-    <text x="32" y="119" font-size="12.5"><tspan fill="#5c5c5c">uptime  </tspan><tspan fill="#cfcfcf">5y 3m 12d</tspan><tspan fill="#525252">  (1929d · since 2021)</tspan></text>
+    <text x="32" y="119" font-size="12.5"><tspan fill="#5c5c5c">uptime  </tspan><tspan fill="#cfcfcf">5y 3m 13d</tspan><tspan fill="#525252">  (1929d · since 2021)</tspan></text>
   </g>
 
   <!-- Top divider -->
@@ -39,7 +39,7 @@
   <g class="mono" font-size="12" xml:space="preserve">
     <text x="32" y="169"><tspan fill="#5c5c5c">year    </tspan><tspan fill="#404040">[</tspan><tspan fill="#d4d4d4">████████████████████</tspan><tspan fill="#282828"></tspan><tspan fill="#404040">]</tspan><tspan fill="#8a8a8a">  99.8%</tspan></text>
     <text x="32" y="191"><tspan fill="#5c5c5c">repos   </tspan><tspan fill="#cfcfcf">01 public</tspan><tspan fill="#444444"> · </tspan><tspan fill="#8a8a8a">1 stars</tspan></text>
-    <text x="32" y="213"><tspan fill="#5c5c5c">sync    </tspan><tspan fill="#a0a0a0">2026-12-31 02:38 +03</tspan><tspan fill="#444444"> · </tspan><tspan fill="#5c5c5c">12h cron</tspan></text>
+    <text x="32" y="213"><tspan fill="#5c5c5c">sync    </tspan><tspan fill="#a0a0a0">2026-12-31 08:28 +03</tspan><tspan fill="#444444"> · </tspan><tspan fill="#5c5c5c">12h cron</tspan></text>
   </g>
 
   <!-- Bottom vertical divider -->
